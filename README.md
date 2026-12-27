@@ -7,7 +7,7 @@
 </p>
 
 
-[Explore my interactive Tennis GOAT Tableau dashboard](https://public.tableau.com/app/profile/vishal.srikanth/viz/WhoistheGOATofTennis/02KPICommandCenter2))
+[Explore my interactive Tennis GOAT Tableau dashboard](https://public.tableau.com/app/profile/vishal.srikanth/viz/WhoistheGOATofTennis/02KPICommandCenter2)
 
 
 > **What happens when the greatest debate in tennis is examined point by point, rather than decided by a single trophy count?**
