@@ -1,7 +1,14 @@
 # Who is the GOAT of Tennis?
 ### Federer. Nadal. Djokovic. Three extraordinary careers. One difficult question.
 
-**Check out my Tableau Dashboard** ([Tableau Dashboard](https://public.tableau.com/app/profile/vishal.srikanth/viz/WhoistheGOATofTennis/02KPICommandCenter2))
+<!-- Centered Dashboard Preview -->
+<p align="center">
+  <img src="who is the goat tableau dashboard profiles page (1).png" alt="MapKW" width="600px">
+</p>
+
+
+[Explore my interactive Tennis GOAT Tableau dashboard](https://public.tableau.com/app/profile/vishal.srikanth/viz/WhoistheGOATofTennis/02KPICommandCenter2))
+
 
 > **What happens when the greatest debate in tennis is examined point by point, rather than decided by a single trophy count?**
 
